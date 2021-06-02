@@ -1,0 +1,8 @@
+-  [Choreo Documentation Guidelines](https://github.com/wso2/docs-choreo-dev/wiki/Choreo-Documentation-Guidelines-and-Best-Practices)    
+   -  [Voice and Tone](https://github.com/wso2/docs-choreo-dev/wiki/Voice-and-Tone)   
+   -  [Content Style](https://github.com/wso2/docs-choreo-dev/wiki/Content-Style)
+       -  [Titles and Headings](https://github.com/wso2/docs-choreo-dev/wiki/Titles-and-Headings)
+       -  [Images](https://github.com/wso2/docs-choreo-dev/wiki/Images)
+       -  [Lists](https://github.com/wso2/docs-choreo-dev/wiki/Lists)
+   -  [Text Formatting](https://github.com/wso2/docs-choreo-dev/wiki/Text-Formatting)
+   -  [Standard Terminology](https://github.com/wso2/docs-choreo-dev/wiki/Standard-Terminology)
