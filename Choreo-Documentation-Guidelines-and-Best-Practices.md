@@ -1,0 +1,3 @@
+Welcome to the Choreo style guide, which facilitates the creation of Choreo content in a consistent and professional manner.<br>
+
+This guide provides a comprehensive overview of the general voice, tone, content style, and text formatting to follow when contributing to Choreo documentation. The content style and formatting conventions followed here are based on the [Google developer documentation style guide](https://developers.google.com/style)
