@@ -1,1 +1,1 @@
-Welcome to the docs-choreo-dev wiki!
+Welcome to the Choreo documentation style guide, which facilitates writing clear and consistent documentation.
