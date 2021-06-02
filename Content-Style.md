@@ -1,1 +1,1 @@
-It is important to follow a consistent style to create content that looks professional. This page describes the content style to follow across all Choreo-related content.
+It is important to follow a consistent style to create content that looks professional. This page describes the style to follow across all Choreo-related content.
