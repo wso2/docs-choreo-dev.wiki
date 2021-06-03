@@ -8,9 +8,9 @@ It is important to follow a consistent style to create content that looks profes
   For example, iPaaS. 
 
 * If you have hyphenated compounds in the main title, capitalize the first word, and capitalize all subsequent words in the compound except for:
-   * articles (a, an, and the).
-   * prepositions of three or fewer letters (like to and of).
-   * coordinating conjunctions (for, and, nor, but, or, yet, and so). 
+   * Articles (a, an, and the).
+   * Prepositions of three or fewer letters (like to and of).
+   * Coordinating conjunctions (for, and, nor, but, or, yet, and so). 
 
 * Don't skip levels of the heading hierarchy. For example, put a <level 3> heading only under a <level 2> heading.
 
