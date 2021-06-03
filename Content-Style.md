@@ -8,9 +8,9 @@ It is important to follow a consistent style to create content that looks profes
   For example, iPaaS. 
 
 * If you have hyphenated compounds in the main title, capitalize the first word, and capitalize all subsequent words in the compound except for:
-> * articles (a, an, and the).
-> * prepositions of three or fewer letters (like to and of).
-> * coordinating conjunctions (for, and, nor, but, or, yet, and so). 
+   * articles (a, an, and the).
+   * prepositions of three or fewer letters (like to and of).
+   * coordinating conjunctions (for, and, nor, but, or, yet, and so). 
 
 * Don't skip levels of the heading hierarchy. For example, put a <level 3> heading only under a <level 2> heading.
 
@@ -26,9 +26,9 @@ It is important to follow a consistent style to create content that looks profes
 * Do not present new information in images. Always provide an equivalent text explanation with the image.
 
 * Be sure to adhere to the following when you capture screenshots:
-> * Crop images to focus on the area.
-> * Highlight UI elements when needed.
-> * Mask sensitive information in the UI.
+   * Crop images to focus on the area.
+   * Highlight UI elements when needed.
+   * Mask sensitive information in the UI.
 
 ## Lists
 
@@ -44,10 +44,10 @@ It is important to follow a consistent style to create content that looks profes
 
 * Use a bulleted list for items that have something in common but don’t need to appear in a particular order. <br>
  For example, <br>
-> > Choreo supports the following trigger types:
-> > * API
-> > * Manual
-> > * Schedule
+  Choreo supports the following trigger types:
+    * API
+    * Manual
+    * Schedule
 
 ### Numbered lists
 
