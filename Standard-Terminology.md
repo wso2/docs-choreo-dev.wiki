@@ -2,8 +2,8 @@ Be sure to use the following terms consistently with the correct capitalization 
 
 * API (Plural should be APIs) 
 * Choreo 
-* Choreo console 
-* Choreo Developer Portal 
+* Choreo Console 
+* API Developer Portal 
 * DevOps 
 * EiPasS 
 * email (no hyphen) 
