@@ -6,4 +6,4 @@
        -  [Lists](https://github.com/wso2/docs-choreo-dev/wiki/Content-Style#lists)
    -  [Text Formatting](https://github.com/wso2/docs-choreo-dev/wiki/Text-Formatting)
    -  [Standard Terminology](https://github.com/wso2/docs-choreo-dev/wiki/Standard-Terminology)
--[User Experience Text Guidelines](https://github.com/wso2/docs-choreo-dev/wiki/User-Experience-Text-Guidelines)
+-  [User Experience Text Guidelines](https://github.com/wso2/docs-choreo-dev/wiki/User-Experience-Text-Guidelines)
