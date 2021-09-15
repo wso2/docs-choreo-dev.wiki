@@ -12,7 +12,8 @@ Be sure to use the following terms consistently with the correct capitalization 
 * Google Sheets 
 * HTTP 
 * iPaaS 
-* middleware (no dash after middle) 
+* middleware (no dash after middle)
+* OAuth 2.0  
 * on-premises (do not use on-premise) 
 * open source 
 * Web services (Uppercase for W and lowercase for s)  
