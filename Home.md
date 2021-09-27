@@ -4,7 +4,7 @@ The information provided in this wiki space facilitates the creation of Choreo-r
 
 Following are some of the important guidelines to help you get started:
 
-* Documentation process: 
+* Documentation process: https://github.com/wso2/docs-choreo-dev/wiki/Documentation-Process
 * General writing style: https://github.com/wso2/docs-choreo-dev/wiki/General-Writing-Style
 * Markdown file naming conventions and content formatting: https://github.com/wso2/docs-choreo-dev/wiki/Markdown-File-Naming-Conventions-and-Content-Formatting
 * Correct usage of common terms: https://github.com/wso2/docs-choreo-dev/wiki/Standard-Terminology
