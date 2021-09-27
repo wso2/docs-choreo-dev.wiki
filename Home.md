@@ -2,7 +2,7 @@ Welcome to the Choreo documentation wiki!
 
 The information provided in this wiki space facilitates the creation of Choreo-related content contributions in a consistent voice and professional manner. 
 
-Following are some of the important guidelines to help you get started:
+Following are the important guidelines you need to follow when contributing:
 
 * Documentation process: https://github.com/wso2/docs-choreo-dev/wiki/Documentation-Process
 * General writing style: https://github.com/wso2/docs-choreo-dev/wiki/General-Writing-Style
