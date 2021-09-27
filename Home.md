@@ -6,8 +6,8 @@ Following are some of the important guidelines to help you get started:
 
 * Documentation process: 
 * General writing style: https://github.com/wso2/docs-choreo-dev/wiki/General-Writing-Style
-* Correct usage of common terms: https://github.com/wso2/docs-choreo-dev/wiki/Standard-Terminology
 * Markdown file naming conventions and content formatting: https://github.com/wso2/docs-choreo-dev/wiki/Markdown-File-Naming-Conventions-and-Content-Formatting
+* Correct usage of common terms: https://github.com/wso2/docs-choreo-dev/wiki/Standard-Terminology
 
 
 Following are some of the additional learning resources you can refer to:
