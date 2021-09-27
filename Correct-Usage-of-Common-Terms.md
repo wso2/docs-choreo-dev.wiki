@@ -1,4 +1,4 @@
-Be sure to use the following terms consistently with the correct capitalization in the documentation whenever applicable:
+Be sure to use the following standard terms consistently with the correct capitalization in the documentation whenever applicable:
 
 * API (Plural should be APIs) 
 * Choreo 
