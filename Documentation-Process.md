@@ -1,38 +1,42 @@
-This document describes the process to follow when you want to contribute to documentation on a new feature or improvement in Choreo, 
+This page describes the Choreo documentation process. 
 
-1. Create a document in Markdown format with a description of the feature, how it works, the problems it solves, etc. Be sure to include all the required details to use as the foundation for the documentation.
-2. Send a pull request to https://github.com/wso2/docs-choreo-dev/tree/dev/en.
+## Why document
+To help end users understand and use Choreo effectively to get their use cases done
 
-> If you want to share a google doc with details, you must create a new task type issue in https://github.com/wso2-enterprise/choreo/issues, add the `Type/Docs`, `Area/DocSite` labels, and attach a Google document with all the required details related to the task. 
+## What to document
+Any aspect that is not intuitive to be done only via the UI or information on using product configurations need to be documented. For example, features involving many steps, learning material, complex configurations, etc.
 
-Following is a feature document template that describes what each section should include:
+## How to document?
+You must follow the Choreo documentation guidelines and create content in Markdown.
 
-[Introduction]
+## Documentation process
 
-The introduction is a brief description of your feature. Write a paragraph or two that summarizes the purpose and function of this feature. Start with a one- or two-sentence summary of what the feature does and/or what problem it solves.
-You can give more descriptive information in a second paragraph. This paragraph should answer the questions: "What does this feature do?" and "Why would I use it?" If your feature has a range of functionality, you can briefly mention them here and go into detail later in the subsequent sections.
+1. Fork the https://github.com/wso2/docs-choreo-dev repository on GitHub.
+2. Add/edit necessary Markdown files as well as relevant image files.
+   > Note: You must follow the writing guidelines, markdown file naming conventions, and content formatting guidelines when you create content
+3. If you add a new Markdown content file, add the file appropriately as an entry in the `mkdocs.yml` file.
+4. Send a pull request (PR). 
+5. Once you add all necessary content and you are ready for a review,  remove any `Draft` markers and assign a reviewer.
+6. Once the review is done and the PR is merged, verify the overall content in the documentation dev site.
+7. Once verified in the dev site, communicate with the doc team and get the changes pushed to the production doc site.
 
-[Prerequisites]
+## Roles and responsibilities
 
-If the new feature requires any prerequisites to get started (another feature, etc.), mention it here.
-Also, mention any warnings or other important notices if applicable.
+Here’s a summary of the main roles involved in the documentation process and their responsibilities:
 
-[Usage]
+| **Role**                 | **Responsibility**           |
+|--------------------------|------------------------------|
+| **PR owner/product SME** | Creating the draft content according to the documentation process and guidelines. |
+|                          | Validating the content. | 
+|                          | Making sure all the required steps and artifacts needed to test the content is available. |                     
+|                          | Working with the writer to provide additional information if required. |
+| **Writer**               | Testing and validating the draft content. |
+|                          | Copy editing the content, i.e., grammar checks, keyword usage, linking, rephrasing, SEO, etc.|
+|                          | Reviewing the content from the user’s perspective to ensure it answers the question “why?”, addresses use cases, and includes best practices and diagrams.                             |
+|                          | Determining the best location and structure for the content in the documentation architecture.|                              
+|                          | Publishing and maintaining the content.                             |    
 
-Explain the user stories/scenarios that the feature applies to and information on how to use the feature.
+## Documentation templates
 
-[Examples]
-
-Show what the feature does as concisely as possible. Users should be able to figure out how the feature solves their problem by looking at the example. Make sure the functionality you are providing is obvious, and that any related APIs, configurations, data types, and other elements are included or mentioned.
-
-[Limitations]
-
-Describe infrastructure compatibility, version compatibility, etc. If there are known issues, include them under specific headings here.
-
-[Best practices]
-
-Highlight the best practices about the feature and its usage. 
-
-[Troubleshooting & FAQs]
-
-Address questions that are likely to be asked frequently by users. Outline common problems that users would encounter along with solutions. Explain how the users may get to the root of the problem through troubleshooting. A list of error codes resulting from the feature, problem logs with causes, and an exception table if applicable.
+* [Feature documentation template]()
+* [Tutorial template]()
