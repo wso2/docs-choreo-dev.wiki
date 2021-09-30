@@ -1,4 +1,4 @@
--  [Choreo Documentation Guidelines](https://github.com/wso2/docs-choreo-dev/wiki)    
+-  [Choreo Documentation Process and Guidelines](https://github.com/wso2/docs-choreo-dev/wiki/Choreo-Documentation-Process-and-Guidelines)    
    -  [Documentation process](https://github.com/wso2/docs-choreo-dev/wiki/Documentation-Process)   
    -  [General writing style](https://github.com/wso2/docs-choreo-dev/wiki/General-Writing-Style)
        -  [Voice and Tone](https://github.com/wso2/docs-choreo-dev/wiki/General-Writing-Style#voice-and-tone)
