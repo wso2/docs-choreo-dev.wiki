@@ -14,7 +14,7 @@ You must follow the Choreo documentation guidelines and create content in Markdo
 
 1. Fork the https://github.com/wso2/docs-choreo-dev repository on GitHub.
 2. Add/edit necessary Markdown files as well as relevant image files.
-   > Note: You must follow the writing guidelines, markdown file naming conventions, and content formatting guidelines when you create content
+   > Note: You must follow the [writing guidelines](https://github.com/wso2/docs-choreo-dev/wiki/General-Writing-Style), [markdown file naming conventions, and content formatting guidelines](https://github.com/wso2/docs-choreo-dev/wiki/Markdown-File-Naming-Conventions-and-Content-Formatting) when you create content.
 3. If you add a new Markdown content file, add the file appropriately as an entry in the `mkdocs.yml` file.
 4. Send a pull request (PR). 
 5. Once you add all necessary content and you are ready for a review,  remove any `Draft` markers and assign a reviewer.
