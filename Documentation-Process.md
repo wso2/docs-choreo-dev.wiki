@@ -4,7 +4,8 @@ This page describes the Choreo documentation process.
 To help end users understand and use Choreo effectively to get their use cases done
 
 ## What to document
-Any aspect that is not intuitive to be done only via the UI or information on using product configurations need to be documented. For example, features involving many steps, learning material, complex configurations, etc.
+Any aspect that is not intuitive to be done only via the UI or information on using product configurations need to be documented. 
+For example, features involving many steps, learning material, complex configurations, etc.
 
 ## How to document?
 You must follow the Choreo documentation guidelines and create content in Markdown.
@@ -38,5 +39,5 @@ Here’s a summary of the main roles involved in the documentation process and t
 
 ## Documentation templates
 
-* [Feature documentation template]()
-* [Tutorial template]()
+* [Feature documentation template](https://github.com/wso2/docs-choreo-dev/wiki/Feature-Documentation-Template)
+* [Tutorial template](https://github.com/wso2/docs-choreo-dev/wiki/Tutorial-Template)
