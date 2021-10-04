@@ -1,6 +1,8 @@
 This page describes the standard file naming convention and text-formatting guidelines to follow across all Choreo-related content to maintain consistency. 
 
-## File naming convention 
+## File naming convention
+
+### Markdown file names 
 
 Use meaningful file names and always specify the file name in [kebab case or hyphen-separated style](https://en.wikipedia.org/wiki/Letter_case#Special_case_styles).
 
@@ -10,6 +12,16 @@ For example,
 * work-with-triggers.md
 
 > Try to keep the file name and the markdown content main title consistent. For example, If the file name is key-concepts.md, the markdown content main title would be Key Concepts.
+
+
+### Image names 
+
+Use meaningful image names and always specify the name in [kebab case or hyphen-separated style](https://en.wikipedia.org/wiki/Letter_case#Special_case_styles).
+
+For example,
+
+* developer-portal.png
+* logs-panel.png
 
 
 ## Text-formatting guidelines 
