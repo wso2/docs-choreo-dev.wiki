@@ -53,8 +53,8 @@ It is important to follow a consistent style to create content that looks profes
 
 For example,
 
-* ![Publish API](../assets/img/services/publish-api.png)
-* ![View latency details](../assets/img/observability/view-latency-details.png)
+* `![Publish API](../assets/img/services/publish-api.png)`
+* `![View latency details](../assets/img/observability/view-latency-details.png)`
 
 ## Lists
 
