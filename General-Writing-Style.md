@@ -35,6 +35,8 @@ It is important to follow a consistent style to create content that looks profes
 
 * Images should be in .png format.
 
+> For guidelines on naming images, see [image file naming convention](https://github.com/wso2/docs-choreo-dev/wiki/Markdown-File-Naming-Conventions-and-Content-Formatting#image-names)
+
 * Do not overuse images in a document. Images need to be added only when the UI is not intuitive.
 
 * Do not present new information in images. Always provide an equivalent text explanation with the image.
@@ -43,6 +45,16 @@ It is important to follow a consistent style to create content that looks profes
 > * Crop images to focus on the area.
 > * Highlight UI elements when needed.
 > * Mask sensitive information in the UI.
+
+* Add an ALT tag to every image. Following are a few tips to help you come up with appropriate ALT tags:
+> * Make sure the ALT tag provides enough detail for users and search engines to relate the image to the context.
+> * Don’t use the same keyword in all images in a page.
+> * Limit the ALT tag character count to a maximum of 125 characters.
+
+For example,
+
+* ![Publish API](../assets/img/services/publish-api.png)
+* ![View latency details](../assets/img/observability/view-latency-details.png)
 
 ## Lists
 
