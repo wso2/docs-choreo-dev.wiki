@@ -4,7 +4,7 @@ This page describes the standard file naming convention and text-formatting gui
 
 ### Markdown file names 
 
-Use meaningful file names and always specify the file name in [kebab case or hyphen-separated style](https://en.wikipedia.org/wiki/Letter_case#Special_case_styles).
+Use meaningful file names and always specify the file name in [kebab case or hyphen-separated style](https://en.wikipedia.org/wiki/Letter_case#Kebab_case).
 
 For example,
 
