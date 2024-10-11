@@ -5,9 +5,11 @@ Be sure to use the following standard terms consistently with the correct capita
 * Choreo Console 
 * API Developer Portal 
 * DevOps 
-* EiPasS 
+* EiPasS
 * email (no hyphen) 
-* GitHub 
+* GitHub
+* Bitbucket
+* GitLab 
 * Google Calendar 
 * Google Sheets 
 * HTTP 
@@ -18,3 +20,8 @@ Be sure to use the following standard terms consistently with the correct capita
 * open source 
 * Web services (Uppercase for W and lowercase for s)  
 * website (one word and not two)
+* VS Code
+* IdP
+* PostgreSQL 
+* MySQL 
+* 
