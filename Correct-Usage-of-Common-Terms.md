@@ -24,4 +24,3 @@ Be sure to use the following standard terms consistently with the correct capita
 * IdP
 * PostgreSQL 
 * MySQL 
-* 
