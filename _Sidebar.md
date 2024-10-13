@@ -6,5 +6,5 @@
        -  [Images](https://github.com/wso2/docs-choreo-dev/wiki/General-Writing-Style#images)
        -  [Lists](https://github.com/wso2/docs-choreo-dev/wiki/General-Writing-Style#lists)
    -  [Markdown file naming conventions and content formatting](https://github.com/wso2/docs-choreo-dev/wiki/Markdown-File-Naming-Conventions-and-Content-Formatting)
-   -  [Correct usage of common terms](https://github.com/wso2/docs-choreo-dev/wiki/Standard-Terminology)
+   -  [Correct usage of common terms](https://github.com/wso2/docs-choreo-dev/wiki/Correct-Usage-of-Common-Terms)
 -  [User Experience Text Guidelines](https://github.com/wso2/docs-choreo-dev/wiki/User-Experience-Text-Guidelines)
