@@ -7,7 +7,7 @@ Listed here are the important guidelines you need to follow when contributing:
 * Documentation process: https://github.com/wso2/docs-choreo-dev/wiki/Documentation-Process
 * General writing style: https://github.com/wso2/docs-choreo-dev/wiki/General-Writing-Style
 * Markdown file naming conventions and content formatting: https://github.com/wso2/docs-choreo-dev/wiki/Markdown-File-Naming-Conventions-and-Content-Formatting
-* Correct usage of common terms: https://github.com/wso2/docs-choreo-dev/wiki/Standard-Terminology
+* Correct usage of common terms: https://github.com/wso2/docs-choreo-dev/wiki/Correct-Usage-of-Common-Terms
 
 
 Following are some of the additional learning resources you can refer to:
