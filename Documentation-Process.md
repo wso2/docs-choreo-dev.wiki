@@ -17,7 +17,7 @@ You must follow the Choreo documentation guidelines and create content in Markdo
    > Note: You must follow the [writing guidelines](https://github.com/wso2/docs-choreo-dev/wiki/General-Writing-Style), [markdown file naming conventions, and content formatting guidelines](https://github.com/wso2/docs-choreo-dev/wiki/Markdown-File-Naming-Conventions-and-Content-Formatting) when you create content.
 3. If you add a new Markdown content file, add the file appropriately as an entry in the `mkdocs.yml` file.
 4. Send a pull request (PR). 
-5. Once you add all necessary content and you are ready for a review,  remove any `Draft` markers and assign a reviewer.
+5. Once you add all necessary content and the PR is ready for a review,  remove any `Draft` markers and assign a reviewer.
 6. Once the review is done and the PR is merged, verify the overall content in the documentation dev site.
 7. Once verified in the dev site, communicate with the doc team and get the changes pushed to the production doc site.
 
