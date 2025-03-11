@@ -12,6 +12,7 @@ Listed here are the important guidelines you need to follow when contributing:
 
 Following are some of the additional learning resources you can refer to:
 
+*  [Writing Effective Feature Documentation](https://docs.google.com/presentation/d/1jC0U1Kn5rxg4qycCCiCrK3ielQGn33KclC7SyArvd70/edit#slide=id.gde02d22d09_0_13)
 *  [A Beginner's Guide to Writing
    Documentation](http://www.writethedocs.org/guide/writing/beginners-guide-to-docs/)
 *  [Documentation
